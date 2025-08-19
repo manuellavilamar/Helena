@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELENA, FICA NA ESCOLA! ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: {
+                            100: '#f3e8ff',
+                            200: '#e9d5ff',
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7e22ce',
+                            800: '#6b21a8',
+                            900: '#581c87',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #8b5cf6 0%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 4rem 0;
+        }
+        
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+        
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: #a855f7;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-item:hover::after {
+            width: 100%;
+        }
+        
+        .prose-purple a {
+            color: #8b5cf6;
+            font-weight: 600;
+        }
+        
+        .prose-purple a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Barra de Navegação Fixa -->
+    <nav class="fixed w-full bg-white shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="text-2xl font-bold text-royal-700">HELENA ❤️</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="nav-item text-gray-700 hover:text-royal-600 font-medium">Início</a>
+                    <a href="#razoes" class="nav-item text-gray-700 hover:text-royal-600 font-medium">10 Razões</a>
+                    <a href="#depoimentos" class="nav-item text-gray-700 hover:text-royal-600 font-medium">Depoimentos</a>
+                    <a href="#votacao" class="nav-item text-gray-700 hover:text-royal-600 font-medium">Votação</a>
+                    <a href="#apoio" class="nav-item text-gray-700 hover:text-royal-600 font-medium">Apoio</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero -->
+    <section id="inicio" class="section bg-gradient-to-br from-royal-100 to-royal-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                        <span class="gradient-text">Helena,</span><br>
+                        <span class="text-royal-800">Não saia da escola! 😭😭</span>
+                    </h1>
+                    <p class="text-xl text-royal-700 mb-8 max-w-lg">
+                        Estou aqui para mostrar que a escola sem tu fica uma merda
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#razoes" class="bg-royal-600 hover:bg-royal-700 text-white font-bold py-3 px-8 rounded-full transition-all shadow-lg hover:shadow-xl">
+                            Ver Razões
+                        </a>
+                        <a href="#votacao" class="border-2 border-royal-600 text-royal-600 font-bold py-3 px-8 rounded-full transition-all hover:bg-royal-50">
+                            Votar Agora
+                        </a>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 flex justify-center">
+                    <div class="floating rounded-2xl overflow-hidden shadow-2xl border-4 border-white transform rotate-2">
+                        <img src="helnina.jpg" alt="Helena delicinha" class="w-full max-w-md">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Razões -->
+    <section id="razoes" class="section bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-royal-800 mb-4">10 RAZÕES PARA VOCÊ FICAR 😀</h2>
+                <div class="w-24 h-1 bg-royal-500 mx-auto mb-8"></div>
+                <p class="text-xl text-royal-600 max-w-2xl mx-auto">
+                    Cada uma dessas razões mostra o quanto você é importante para mim e para todos 
+                </p>
+            </div>
+            
+            <div class="prose-purple prose-lg max-w-none">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Razão 1 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">1.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">A escola vai ficar broxa sem vc</h3>
+                        <p class="text-gray-700">
+                            A escola vai ficar igual quando um pauzinho olha um cu cheio de bosta(todo mole/broxa)
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 2 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">2.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">Todo mundo da escola te m(ama)</h3>
+                        <p class="text-gray-700">
+                            Todo mundo vai entrar em depre sem vc 
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 3 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">3.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">O lanche que vc ama</h3>
+                        <p class="text-gray-700">
+                            Se tu sair, vai perder a chance de comer a merenda lendária: arroz duro com feijão sem sal
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 4 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">4.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">Seus desenhos</h3>
+                        <p class="text-gray-700">
+                            COMO A ESCOLA VAI FICAR SEM SEUS DESENHOS HELENAAAA????
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 5 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">5.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">A MAMADA QUE VC TA ME DEVENDO</h3>
+                        <p class="text-gray-700">
+                            Vai embora da escola antes de dar minha mamada????????
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 6 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">6.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">Sem vc</h3>
+                        <p class="text-gray-700">
+                            Sem tu, a escola perde 100% da graça e vira só curso técnico de bosta
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 7 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">7.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">Invejososssssssssssssss</h3>
+                        <p class="text-gray-700">
+                            Até o povo que finge que não gosta de ti vai sentir falta das tuas doideiras
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 8 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">8.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">Buraco maior que um cu</h3>
+                        <p class="text-gray-700">
+                            E a real é: se tu sair, vai deixar um buraco gigante na escola 
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 9 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">9.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">Que vc seja muito feliz na sua nova escola</h3>
+                        <p class="text-gray-700">
+                            Por mais que ninguem concorde com isso, eu espero que vc aproveite bastante essa sua nova escola
+                        </p>
+                    </div>
+                    
+                    <!-- Razão 10 -->
+                    <div class="bg-royal-50 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-royal-600 font-bold text-2xl mb-2">10.</div>
+                        <h3 class="text-xl font-bold text-royal-800 mb-3">SAUDADESSSSSSSSSSS</h3>
+                        <p class="text-gray-700">
+                            SUA VIADAAA, VAMOS SENTIR SUA FALTA, NAO ESQUECE DA GENTEEEEEEE
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="section bg-royal-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-royal-800 mb-4">O QUE DIZEM SOBRE VOCÊ</h2>
+                <div class="w-24 h-1 bg-royal-500 mx-auto mb-8"></div>
+                <p class="text-xl text-royal-600 max-w-2xl mx-auto">
+                    Mensagens especiais de quem te conhece e acredita em você(EU E EU)
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-royal-100 text-royal-600 rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                            A
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Tomás Turbano</h3>
+                            <p class="text-sm text-gray-500">viado</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Helena, vamos sentir sua falta helena, se vc sumir nos vamos atras de vc"
+                    </p>
+                </div>
+                
+                <!-- Depoimento 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-royal-100 text-royal-600 rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                            P
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Xana Dara</h3>
+                            <p class="text-sm text-gray-500">sapatao</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "NAO JOGUE SEU TALENTO FORA HELENA, EU QUERO VC FAMOSA COM SEUS DESENHOS OUVIU PUTA"
+                    </p>
+                </div>
+                
+                <!-- Depoimento 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-royal-100 text-royal-600 rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                            T
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Enzo Pirocchini</h3>
+                            <p class="text-sm text-gray-500">trans</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "AAAAAAAAAAAAAAAAAAA, NAO VAI EMBORA, VOU ENTRAR EM DEPREEE"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Votação -->
+    <section id="votacao" class="section bg-white">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-royal-600 to-royal-400 text-white rounded-2xl p-8 shadow-2xl">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">VOTAÇÃO OFICIAL</h2>
+                    <p class="text-xl">
+                        Você acredita que Helena deve continuar na escola?
+                    </p>
+                </div>
+                
+                <div class="bg-white bg-opacity-20 rounded-xl p-6 backdrop-blur-sm">
+                    <div class="flex flex-col space-y-4 mb-6">
+                        <button onclick="vote('yes')" class="bg-white text-royal-600 hover:bg-gray-100 font-bold py-4 px-8 rounded-full text-lg transition-all flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            SIM, ELA DEVE FICAR!(SIM)
+                        </button>
+                        
+                        <button onclick="vote('no')" class="bg-royal-800 text-white hover:bg-royal-900 font-bold py-4 px-8 rounded-full text-lg transition-all flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                            NÃO, ELA PODE SAIR(SE FODE)
+                        </button>
+                    </div>
+                    
+                    <div class="text-center">
+                        <h3 class="font-bold mb-2">RESULTADO ATUAL</h3>
+                        <div class="mb-1 text-4xl font-bold">100%</div>
+                        <div class="text-sm opacity-90">
+                            Todas as <span class="font-bold">320 pessoas</span> que votaram querem que Helena fique!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Apoio -->
+    <section id="apoio" class="section bg-royal-800 text-white">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">DEIXE SEU APOIO</h2>
+                <div class="w-24 h-1 bg-royal-300 mx-auto mb-8"></div>
+                <p class="text-xl opacity-90">
+                    Escreva uma mensagem especial para motivar Helena a continuar(Ela nao vai😭😭)
+                </p>
+            </div>
+            
+            <form class="space-y-6">
+                <div>
+                    <label for="nome" class="block mb-2 font-medium">Seu Nome</label>
+                    <input type="text" id="nome" class="w-full px-4 py-3 rounded-lg bg-royal-700 border border-royal-600 focus:border-royal-400 focus:ring-2 focus:ring-royal-400 text-white placeholder-royal-300">
+                </div>
+                
+                <div>
+                    <label for="relacao" class="block mb-2 font-medium">Sua Relação com a Helena</label>
+                    <select id="relacao" class="w-full px-4 py-3 rounded-lg bg-royal-700 border border-royal-600 focus:border-royal-400 focus:ring-2 focus:ring-royal-400 text-white">
+                        <option value="">Selecione...</option>
+                        <option value="Colega">Colega de turma</option>
+                        <option value="Amigo">Amigo(a)</option>
+                        <option value="Professor">Amante</option>
+                        <option value="Familiar">Pinguim dela</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="mensagem" class="block mb-2 font-medium">Sua Mensagem</label>
+                    <textarea id="mensagem" rows="5" class="w-full px-4 py-3 rounded-lg bg-royal-700 border border-royal-600 focus:border-royal-400 focus:ring-2 focus:ring-royal-400 text-white placeholder-royal-300" placeholder="Escreva aqui por que você quer que Helena fique na escola..."></textarea>
+                </div>
+                
+                <button type="button" onclick="enviarMensagem()" class="w-full bg-royal-500 hover:bg-royal-600 text-white font-bold py-4 px-6 rounded-lg text-lg transition-all">
+                    ENVIAR MENSAGEM DE APOIO
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-royal-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="text-2xl font-bold mb-6">HELENA, VOCÊ CONSEGUE! 💜</div>
+            <p class="text-xl mb-6 max-w-2xl mx-auto">#naovaiemboradaescolahelena</p>
+            
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#inicio" class="text-royal-300 hover:text-white">Início</a>
+                <a href="#razoes" class="text-royal-300 hover:text-white">Razões</a>
+                <a href="#votacao" class="text-royal-300 hover:text-white">Votação</a>
+                <a href="#apoio" class="text-royal-300 hover:text-white">Apoio</a>
+            </div>
+            
+            <p class="text-sm text-royal-400">Feito com carinho da minha xereca lisa</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sistema de votação
+        function vote(choice) {
+            if(choice === 'yes') {
+                alert('Obrigado por votar! Vamos mostrar para Helena o quanto ela é importante para todos nós! ❤️');
+            } else {
+                alert('Sua opinião foi registrada, mas felizmente ninguém concorda - 100% querem que Helena fique!');
+            }
+        }
+        
+        // Sistema de mensagens
+        function enviarMensagem() {
+            const nome = document.getElementById('nome').value.trim();
+            const mensagem = document.getElementById('mensagem').value.trim();
+            
+            if(nome && mensagem) {
+                alert('Mensagem enviada com sucesso! Obrigado por apoiar a Helena em sua jornada educacional.');
+                document.getElementById('nome').value = '';
+                document.getElementById('mensagem').value = '';
+            } else {
+                alert('Por favor, preencha todos os campos para enviar sua mensagem.');
+            }
+        }
+        
+        // Efeito de rolagem suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Efeito de hover nos itens de navegação
+        const navItems = document.querySelectorAll('.nav-item');
+        
+        navItems.forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                navItems.forEach(nav => nav.style.opacity = '0.5');
+                this.style.opacity = '1';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                navItems.forEach(nav => nav.style.opacity = '1');
+            });
+        });
+    </script>
+</body>
